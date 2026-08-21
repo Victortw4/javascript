@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nacionalidade</title>
+</head>
+<body>
+    <h1>Da onde você é?</h1>
+    Digite da onde você é: <input type="text" name="txtpais" id="txtpais">
+    <input type="button" value="Verificar" onclick="identificar()">
+    <div id="res"></div>
+
+    <script>
+        function identificar() {
+            var txtpais = document.getElementById("txtpais")
+            var res = document.querySelector("div#res")
+            var país = txtpais.value
+            res.innerHTML = `<p>Você está vivendo em <strong>${país}</strong>!</p>`
+            
+            var país = txtpais.value.trim().toLowerCase()
+            if (país === "brasil") {
+                res.innerHTML += `<p>Você é <strong>Brasileiro</strong>!</p>`
+            }
+            else {
+                res.innerHTML += `<p>Você é <strong>Estrangeiro</strong>!</p>`
+            }    
+        }
+    </script>
+</body>
+</html>

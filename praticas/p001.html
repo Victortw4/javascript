@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praticando o que eu sei de HTML CSS e JS 1</title>
+    <style>
+        body {
+            min-height: 100vh;
+            background: linear-gradient(to bottom, #29CC65, #3D995F, #3D664C);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3.5em;
+        }
+
+        h2 {
+            font-size: 3em;
+        }
+
+        ol {
+            text-indent: 10px;
+            font-size: 2em;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Melhores personagens de My Hero Academia</h1>
+    
+    <h2>Lista de Personagens</h2>
+    <ol type="I" id="lista"></ol>
+
+    <script>
+        let personagens = prompt("Digite seus personagens favoritos de My Hero Academia na ordem que você mais gosta separados por vírgula.")
+
+        let lista = personagens.split(",")
+
+        let ol = document.getElementById("lista")
+
+        for (let i = 0; i < lista.length; i++) {
+
+        if (lista[i] != "") {
+        ol.innerHTML += `<li>${lista[i]}</li>`;
+    }
+}
+
+        alert("Muito obrigado! organizei os seus personagens para você dar uma olhada.")
+    </script>
+</body>
+</html>
